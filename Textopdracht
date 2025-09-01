@@ -1,0 +1,13 @@
+size(1200, 800);
+background(255, 255, 255);
+
+print("lalala");
+println("We are attached");
+print("but im not");
+
+fill(225, 0, 0);
+text("Lalalalala", 20, 70);
+fill(255, 255, 0);
+text("Ryan", 20, 90);
+fill(0, 0, 255);
+text("van Domburg", 20, 110);
